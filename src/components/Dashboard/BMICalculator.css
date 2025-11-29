@@ -1,0 +1,33 @@
+.bmi-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.bmi-result {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f9fafb;
+  border-radius: 0.5rem;
+  margin-top: 1rem;
+}
+
+.bmi-value {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.bmi-category {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.bmi-underweight { color: #f59e0b; }
+.bmi-normal { color: #10b981; }
+.bmi-overweight { color: #f97316; }
+.bmi-obese { color: #ef4444; }

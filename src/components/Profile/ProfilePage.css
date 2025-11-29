@@ -1,0 +1,33 @@
+.profile-container {
+  max-width: 600px;
+  margin: 2rem auto;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.profile-header h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.btn-edit {
+  color: #3b82f6;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-edit:hover {
+  text-decoration: underline;
+}
+
+input:disabled, select:disabled {
+  background-color: #f3f4f6;
+  cursor: not-allowed;
+}
